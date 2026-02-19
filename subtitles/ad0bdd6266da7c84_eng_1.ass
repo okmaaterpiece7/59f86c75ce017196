@@ -1,0 +1,478 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.02,0:00:12.69,Default,,0,0,0,,{\an8}[heist music playing]
+Dialogue: 0,0:00:20.61,0:00:22.53,Default,,0,0,0,,I know we've been at this all night,
+Dialogue: 0,0:00:22.61,0:00:26.32,Default,,0,0,0,,but our next heist is gonna be the one\Nthat puts The Bad Guys on the map.
+Dialogue: 0,0:00:26.41,0:00:27.54,Default,,0,0,0,,I'm sure of it.
+Dialogue: 0,0:00:27.62,0:00:28.71,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:00:33.04,0:00:34.75,Default,,0,0,0,,[Wolf] You're with me, Shark.
+Dialogue: 0,0:00:35.54,0:00:37.83,Default,,0,0,0,,We just have to figure out what it is.
+Dialogue: 0,0:00:37.92,0:00:40.67,Default,,0,0,0,,So, come on. There are no bad ideas here.
+Dialogue: 0,0:00:41.38,0:00:42.47,Default,,0,0,0,,Sleep.
+Dialogue: 0,0:00:42.55,0:00:43.76,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:43.84,0:00:45.22,Default,,0,0,0,,[Snake grunts]
+Dialogue: 0,0:00:45.30,0:00:46.72,Default,,0,0,0,,Okay.
+Dialogue: 0,0:00:47.26,0:00:49.76,Default,,0,0,0,,I don't know how we steal {\i1}sleep,{\i0}
+Dialogue: 0,0:00:49.85,0:00:52.94,Default,,0,0,0,,but I did say there was no bad ideas,
+Dialogue: 0,0:00:53.02,0:00:54.56,Default,,0,0,0,,so it goes on the list.
+Dialogue: 0,0:00:56.94,0:01:00.49,Default,,0,0,0,,No, I need sleep.\NYou're stealing it from me.
+Dialogue: 0,0:01:00.57,0:01:04.57,Default,,0,0,0,,We can rest once we're the best\Nworst Bad Guys this town has ever seen.
+Dialogue: 0,0:01:04.65,0:01:07.53,Default,,0,0,0,,And for that, we need a really big score.
+Dialogue: 0,0:01:07.61,0:01:08.94,Default,,0,0,0,,[screams, grunts]
+Dialogue: 0,0:01:09.87,0:01:11.62,Default,,0,0,0,,[jabbers, grunts]
+Dialogue: 0,0:01:11.70,0:01:12.99,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:01:13.08,0:01:14.29,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:01:14.37,0:01:18.46,Default,,0,0,0,,Maybe, before we steal more stuff,\Nwe could clean up the loot we have?
+Dialogue: 0,0:01:19.25,0:01:20.67,Default,,0,0,0,,Let's just move.
+Dialogue: 0,0:01:20.75,0:01:24.05,Default,,0,0,0,,Yeah, shouldn't a real lair\Nbe big enough for all our loot?
+Dialogue: 0,0:01:24.13,0:01:25.80,Default,,0,0,0,,This {\i1}is{\i0} a real lair.
+Dialogue: 0,0:01:25.88,0:01:28.22,Default,,0,0,0,,It's just, you know, a starter lair.
+Dialogue: 0,0:01:28.30,0:01:29.26,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:01:29.34,0:01:34.05,Default,,0,0,0,,[chuckles] Which is exactly\Nwhy we need to pull off a big heist,
+Dialogue: 0,0:01:34.14,0:01:36.23,Default,,0,0,0,,so we can move into the big league.
+Dialogue: 0,0:01:36.31,0:01:38.56,Default,,0,0,0,,[gasps] I know! Let's steal a better lair.
+Dialogue: 0,0:01:38.65,0:01:39.86,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:01:39.94,0:01:41.53,Default,,0,0,0,,This is a perfectly good lair.
+Dialogue: 0,0:01:41.61,0:01:43.36,Default,,0,0,0,,I mean, it's bad… [splutters]
+Dialogue: 0,0:01:43.44,0:01:45.07,Default,,0,0,0,,Because we're bad, not good.
+Dialogue: 0,0:01:45.15,0:01:46.78,Default,,0,0,0,,Good at being bad. I…
+Dialogue: 0,0:01:47.61,0:01:49.61,Default,,0,0,0,,Let's all just get some sleep.
+Dialogue: 0,0:01:49.70,0:01:53.29,Default,,0,0,0,,Tomorrow,\Nwe plan the heist to end all heists.
+Dialogue: 0,0:01:53.99,0:01:57.58,Default,,0,0,0,,But if we end all heists,\Ndon't we have to find new jobs?
+Dialogue: 0,0:01:57.66,0:01:59.79,Default,,0,0,0,,Just go to sleep.
+Dialogue: 0,0:01:59.87,0:02:00.75,Default,,0,0,0,,Good night.
+Dialogue: 0,0:02:01.92,0:02:04.21,Default,,0,0,0,,[Shark] I don't have a résumé\Nor any real skills.
+Dialogue: 0,0:02:05.42,0:02:08.30,Default,,0,0,0,,Anyone want some Sleepyfin Tea? Warm milk?
+Dialogue: 0,0:02:08.38,0:02:09.21,Default,,0,0,0,,No?
+Dialogue: 0,0:02:10.05,0:02:11.01,Default,,0,0,0,,Your loss.
+Dialogue: 0,0:02:12.93,0:02:14.47,Default,,0,0,0,,- [flies buzzing]\N- [gasps]
+Dialogue: 0,0:02:18.94,0:02:20.57,Default,,0,0,0,,[inhales deeply, exhales]
+Dialogue: 0,0:02:25.61,0:02:28.41,Default,,0,0,0,,- [retches]\N- [flies buzzing]
+Dialogue: 0,0:02:30.57,0:02:33.41,Default,,0,0,0,,{\an8}"Don't open, trust me. Snake."
+Dialogue: 0,0:02:33.99,0:02:35.12,Default,,0,0,0,,[retches]
+Dialogue: 0,0:02:36.37,0:02:38.04,Default,,0,0,0,,Just breathe. [exhales]
+Dialogue: 0,0:02:38.12,0:02:39.33,Default,,0,0,0,,[gasps] Don't breathe.
+Dialogue: 0,0:02:39.41,0:02:40.24,Default,,0,0,0,,[retches]
+Dialogue: 0,0:02:42.92,0:02:44.80,Default,,0,0,0,,Gah! I hate messes.
+Dialogue: 0,0:02:44.88,0:02:48.30,Default,,0,0,0,,[sighs] Keep it together.\NDon't let this mess get the best of you.
+Dialogue: 0,0:02:48.38,0:02:50.42,Default,,0,0,0,,- [beep]\N- [orchestral music playing]
+Dialogue: 0,0:02:53.64,0:02:55.64,Default,,0,0,0,,[flies buzzing]
+Dialogue: 0,0:02:59.52,0:03:00.73,Default,,0,0,0,,[fly buzzes]
+Dialogue: 0,0:03:02.06,0:03:03.73,Default,,0,0,0,,Couldn't sleep either, huh, Snake?
+Dialogue: 0,0:03:06.02,0:03:07.19,Default,,0,0,0,,[sips]
+Dialogue: 0,0:03:09.03,0:03:10.24,Default,,0,0,0,,[retches]
+Dialogue: 0,0:03:10.32,0:03:13.03,Default,,0,0,0,,I gotta stop falling for that.\NIt's embarrassing. [sighs]
+Dialogue: 0,0:03:13.87,0:03:14.70,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:03:16.95,0:03:18.29,Default,,0,0,0,,- [creaking]\N- [screams]
+Dialogue: 0,0:03:19.45,0:03:20.45,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:03:21.41,0:03:24.46,Default,,0,0,0,,[screams]
+Dialogue: 0,0:03:24.54,0:03:26.58,Default,,0,0,0,,[distant scream]
+Dialogue: 0,0:03:27.42,0:03:28.76,Default,,0,0,0,,[heist music playing]
+Dialogue: 0,0:03:40.02,0:03:41.52,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:03:42.39,0:03:43.39,Default,,0,0,0,,[hisses]
+Dialogue: 0,0:03:48.48,0:03:49.73,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:04:00.37,0:04:04.12,Default,,0,0,0,,I knew if we all put our heads together,\Nwe'd come up with the perfect score.
+Dialogue: 0,0:04:04.21,0:04:05.50,Default,,0,0,0,,Lay it on us, Piranha.
+Dialogue: 0,0:04:05.58,0:04:09.17,Default,,0,0,0,,If by "perfect" you mean "chore,"\Nand "score" you mean "wheel,"
+Dialogue: 0,0:04:09.25,0:04:11.09,Default,,0,0,0,,then you're right.
+Dialogue: 0,0:04:14.30,0:04:16.72,Default,,0,0,0,,{\an8}[sighs] It's a chore wheel.
+Dialogue: 0,0:04:17.35,0:04:20.40,Default,,0,0,0,,{\an8}Oh, wow! So, so great!
+Dialogue: 0,0:04:20.47,0:04:22.81,Default,,0,0,0,,{\an8}Follow-up question. What is a chore wheel?
+Dialogue: 0,0:04:23.39,0:04:25.48,Default,,0,0,0,,{\an8}It's pretty simple. Everyone takes a spin.
+Dialogue: 0,0:04:25.56,0:04:27.85,Default,,0,0,0,,{\an8}Whatever the arrow lands on\Nis their chore.
+Dialogue: 0,0:04:29.15,0:04:31.28,Default,,0,0,0,,You know, l-l-like cleaning? Yeah?
+Dialogue: 0,0:04:31.36,0:04:33.99,Default,,0,0,0,,I think we can all agree\Nthe lair is a mess, a little bit?
+Dialogue: 0,0:04:34.07,0:04:35.24,Default,,0,0,0,,{\an8}{\i1}Un poquito?{\i0}
+Dialogue: 0,0:04:36.24,0:04:37.24,Default,,0,0,0,,{\an8}Is it?
+Dialogue: 0,0:04:37.82,0:04:38.90,Default,,0,0,0,,{\an8}As it should be.
+Dialogue: 0,0:04:38.99,0:04:41.16,Default,,0,0,0,,{\an8}I'm not messy, you're messy.
+Dialogue: 0,0:04:41.74,0:04:43.49,Default,,0,0,0,,This is worse than game night.
+Dialogue: 0,0:04:43.58,0:04:46.13,Default,,0,0,0,,{\an8}That is too messy,\Neven though I clean up all the time!
+Dialogue: 0,0:04:46.21,0:04:48.59,Default,,0,0,0,,And I'm not gonna do it on my own anymore!
+Dialogue: 0,0:04:48.67,0:04:50.71,Default,,0,0,0,,I was told this was a team, man!
+Dialogue: 0,0:04:51.92,0:04:53.96,Default,,0,0,0,,Hey, where you going?\NI'm not done yelling!
+Dialogue: 0,0:04:54.05,0:04:56.39,Default,,0,0,0,,As the newest member of the group,\Nand the smallest,
+Dialogue: 0,0:04:56.47,0:04:58.47,Default,,0,0,0,,the mess thing can't really be on me.
+Dialogue: 0,0:05:00.60,0:05:02.77,Default,,0,0,0,,- [trash creaking]\N- That could have been anyone.
+Dialogue: 0,0:05:03.27,0:05:05.61,Default,,0,0,0,,What's gotten into you, man?
+Dialogue: 0,0:05:05.69,0:05:08.40,Default,,0,0,0,,The Piranha I know likes destruction,
+Dialogue: 0,0:05:08.48,0:05:10.27,Default,,0,0,0,,not whatever this is.
+Dialogue: 0,0:05:10.36,0:05:13.03,Default,,0,0,0,,That guy brings dynamite to a food fight.
+Dialogue: 0,0:05:13.61,0:05:15.32,Default,,0,0,0,,That's {\i1}work{\i0} me.
+Dialogue: 0,0:05:15.40,0:05:18.19,Default,,0,0,0,,At home, I like to kick back\Nin my cozy spot
+Dialogue: 0,0:05:18.28,0:05:20.32,Default,,0,0,0,,after an honest day of thieving.
+Dialogue: 0,0:05:20.41,0:05:23.46,Default,,0,0,0,,Look. We didn't even realize\Nwe stole two of these.
+Dialogue: 0,0:05:23.54,0:05:25.88,Default,,0,0,0,,That wouldn't happen\Nif we cleaned up around here.
+Dialogue: 0,0:05:25.96,0:05:29.30,Default,,0,0,0,,Well, we did that on purpose.\NUh, they're--they're bookends.
+Dialogue: 0,0:05:29.38,0:05:31.05,Default,,0,0,0,,[chuckles] But I see your point.
+Dialogue: 0,0:05:31.13,0:05:33.26,Default,,0,0,0,,If we're gonna be\Nthe baddest Bad Guys in town,
+Dialogue: 0,0:05:33.34,0:05:34.72,Default,,0,0,0,,we can't steal things twice.
+Dialogue: 0,0:05:36.42,0:05:39.92,Default,,0,0,0,,Which we totally didn't do,\Nbecause those are a set, like I said.
+Dialogue: 0,0:05:40.68,0:05:41.85,Default,,0,0,0,,So, yeah.
+Dialogue: 0,0:05:41.93,0:05:45.06,Default,,0,0,0,,I bet a clean slate will help us\Nthink up the perfect score.
+Dialogue: 0,0:05:46.64,0:05:49.27,Default,,0,0,0,,As our leader, I'll go first.
+Dialogue: 0,0:05:49.35,0:05:52.40,Default,,0,0,0,,I was thinking about challenging you\Nand taking over the gang,
+Dialogue: 0,0:05:52.48,0:05:53.65,Default,,0,0,0,,but I'm good now.
+Dialogue: 0,0:05:54.23,0:05:55.36,Default,,0,0,0,,[choking]
+Dialogue: 0,0:05:59.82,0:06:03.24,Default,,0,0,0,,- Fixing the septic tank.\N- [retches]
+Dialogue: 0,0:06:03.33,0:06:04.92,Default,,0,0,0,,[groans] Tough break.
+Dialogue: 0,0:06:04.99,0:06:07.53,Default,,0,0,0,,[retches]\NWould not want to be Wolf right now.
+Dialogue: 0,0:06:07.62,0:06:10.25,Default,,0,0,0,,Oh, this is just so awful!
+Dialogue: 0,0:06:10.33,0:06:11.83,Default,,0,0,0,,I can't bear it!
+Dialogue: 0,0:06:12.67,0:06:15.09,Default,,0,0,0,,Follow-up question. What is a septic tank?
+Dialogue: 0,0:06:15.17,0:06:17.09,Default,,0,0,0,,It's where all the lair's waste goes.
+Dialogue: 0,0:06:17.88,0:06:19.17,Default,,0,0,0,,Like, from the toilet.
+Dialogue: 0,0:06:20.34,0:06:23.43,Default,,0,0,0,,[humming tune]\NWon't be needing this anymore.
+Dialogue: 0,0:06:23.51,0:06:25.51,Default,,0,0,0,,- [flushing]\N- Thank you, magic trash can.
+Dialogue: 0,0:06:25.60,0:06:26.94,Default,,0,0,0,,Oh.
+Dialogue: 0,0:06:27.02,0:06:30.52,Default,,0,0,0,,I mean, of course I knew that things\Nyou flush don't magically disappear.
+Dialogue: 0,0:06:30.60,0:06:33.10,Default,,0,0,0,,I haven't been putting anything weird\Ndown the toilet.
+Dialogue: 0,0:06:34.48,0:06:36.77,Default,,0,0,0,,Okay. Well, uh, not to worry. [chuckles]
+Dialogue: 0,0:06:36.86,0:06:40.41,Default,,0,0,0,,My uncle was a plumber.\NAs a young pup, I tagged along to help.
+Dialogue: 0,0:06:40.49,0:06:43.54,Default,,0,0,0,,And, yes, by "help"\NI mean case the houses.
+Dialogue: 0,0:06:43.62,0:06:45.87,Default,,0,0,0,,But I did pick up some plumbing knowledge,
+Dialogue: 0,0:06:45.95,0:06:48.41,Default,,0,0,0,,and my first stolen diamond.
+Dialogue: 0,0:06:49.62,0:06:51.29,Default,,0,0,0,,Turned out to be a fake, but still.
+Dialogue: 0,0:06:52.13,0:06:54.34,Default,,0,0,0,,Don't use any drains until I finish.
+Dialogue: 0,0:06:54.42,0:06:56.67,Default,,0,0,0,,And whatever you do,\Ndon't flush the toilet.
+Dialogue: 0,0:06:57.34,0:07:00.64,Default,,0,0,0,,Wolf did it.\NYou gonna let him show you up like that?
+Dialogue: 0,0:07:00.72,0:07:04.02,Default,,0,0,0,,I don't have anything to prove\Nto you or anybody.
+Dialogue: 0,0:07:04.76,0:07:06.80,Default,,0,0,0,,I'm doing it because I want to.
+Dialogue: 0,0:07:09.43,0:07:11.39,Default,,0,0,0,,Cleaning the fridge. Could be worse.
+Dialogue: 0,0:07:16.94,0:07:19.19,Default,,0,0,0,,- What I win?\N- Organizing the loot.
+Dialogue: 0,0:07:19.28,0:07:21.41,Default,,0,0,0,,Really? I never win anything!
+Dialogue: 0,0:07:21.49,0:07:23.08,Default,,0,0,0,,[chuckles] This is great.
+Dialogue: 0,0:07:26.91,0:07:28.45,Default,,0,0,0,,[scoffs] Never gonna happen.
+Dialogue: 0,0:07:30.04,0:07:31.67,Default,,0,0,0,,[sighs] I'll just spin for you.
+Dialogue: 0,0:07:33.21,0:07:34.92,Default,,0,0,0,,Hey, cleaning the bathroom.
+Dialogue: 0,0:07:35.00,0:07:37.96,Default,,0,0,0,,That leaves\Norganizing the disguise closet to me.
+Dialogue: 0,0:07:38.05,0:07:40.72,Default,,0,0,0,,Oh, lucky. I wish I'd won that.
+Dialogue: 0,0:07:40.80,0:07:43.51,Default,,0,0,0,,I'll eat my lucky hat\Nbefore I clean a toilet.
+Dialogue: 0,0:07:43.59,0:07:45.68,Default,,0,0,0,,Oh, that sounds like a challenge to me.
+Dialogue: 0,0:07:45.76,0:07:48.60,Default,,0,0,0,,I'd be happy to cook up\Na nice hat casserole.
+Dialogue: 0,0:07:48.68,0:07:50.10,Default,,0,0,0,,I've got a good recipe.
+Dialogue: 0,0:07:50.18,0:07:53.48,Default,,0,0,0,,I'd like to see any of you\Neven try to lay a finger on it.
+Dialogue: 0,0:07:53.56,0:07:54.90,Default,,0,0,0,,[chuckling] Oh!
+Dialogue: 0,0:07:54.98,0:07:57.23,Default,,0,0,0,,I'm going to get that hat.
+Dialogue: 0,0:07:57.32,0:07:59.70,Default,,0,0,0,,Again, I have nothing to prove.\NI just like headwear.
+Dialogue: 0,0:07:59.78,0:08:01.78,Default,,0,0,0,,Let's make this interesting.
+Dialogue: 0,0:08:01.86,0:08:03.45,Default,,0,0,0,,If we can steal your hat,
+Dialogue: 0,0:08:03.53,0:08:06.66,Default,,0,0,0,,then you have to do your chore,\Nplus all of ours.
+Dialogue: 0,0:08:07.24,0:08:08.66,Default,,0,0,0,,That's a funny story.
+Dialogue: 0,0:08:08.74,0:08:11.12,Default,,0,0,0,,But I'll steal\Nwhatever junk you care about
+Dialogue: 0,0:08:11.20,0:08:13.62,Default,,0,0,0,,before you even get close to my hat.
+Dialogue: 0,0:08:13.71,0:08:17.05,Default,,0,0,0,,You think you can figure out what\Neach of our most prized possessions are,
+Dialogue: 0,0:08:17.13,0:08:20.30,Default,,0,0,0,,and then steal them\Nbefore we nab your silly hat? [scoffs]
+Dialogue: 0,0:08:20.38,0:08:23.97,Default,,0,0,0,,I'm more of a Bad Guy\Nthan the three of you combined.
+Dialogue: 0,0:08:24.05,0:08:25.59,Default,,0,0,0,,So, yeah, I do.
+Dialogue: 0,0:08:25.68,0:08:26.77,Default,,0,0,0,,[bones cracking]
+Dialogue: 0,0:08:26.84,0:08:28.93,Default,,0,0,0,,Oh, it is very on.
+Dialogue: 0,0:08:35.06,0:08:36.85,Default,,0,0,0,,- [Piranha grunts]\N- [Snake hisses]
+Dialogue: 0,0:08:36.94,0:08:38.36,Default,,0,0,0,,[Snake chuckles]
+Dialogue: 0,0:08:38.86,0:08:41.61,Default,,0,0,0,,Yeah, go on.\NWe'll give you a five-minute head start.
+Dialogue: 0,0:08:43.78,0:08:45.03,Default,,0,0,0,,What? It could have worked.
+Dialogue: 0,0:08:50.33,0:08:51.21,Default,,0,0,0,,[kisses]
+Dialogue: 0,0:08:56.12,0:08:58.62,Default,,0,0,0,,Only good thing about nobody ever cleaning
+Dialogue: 0,0:08:58.71,0:09:02.67,Default,,0,0,0,,is that Snake will never find\Nmy most prized possession. [chuckles]
+Dialogue: 0,0:09:02.76,0:09:07.97,Default,,0,0,0,,That is, until Snake has to do my chore,\Nbecause we're definitely gonna win.
+Dialogue: 0,0:09:09.51,0:09:12.39,Default,,0,0,0,,Okay. Been a while\Nsince I've done any plumbing.
+Dialogue: 0,0:09:12.47,0:09:14.47,Default,,0,0,0,,Uh, actually, I've never plumbed.
+Dialogue: 0,0:09:14.56,0:09:16.90,Default,,0,0,0,,But still, totally got this.
+Dialogue: 0,0:09:17.48,0:09:19.69,Default,,0,0,0,,[humming tune]
+Dialogue: 0,0:09:19.77,0:09:20.60,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:09:21.15,0:09:22.07,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:09:22.65,0:09:24.57,Default,,0,0,0,,- [splashing]\N- [toilet flushing]
+Dialogue: 0,0:09:25.44,0:09:26.61,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:09:27.86,0:09:28.70,Default,,0,0,0,,[screams]
+Dialogue: 0,0:09:30.62,0:09:31.62,Default,,0,0,0,,That's a lot.
+Dialogue: 0,0:09:31.70,0:09:32.53,Default,,0,0,0,,[screams]
+Dialogue: 0,0:09:34.04,0:09:34.96,Default,,0,0,0,,Here's the plan.
+Dialogue: 0,0:09:35.04,0:09:38.00,Default,,0,0,0,,I overpower Snake\Nwith my sweet stealth moves,
+Dialogue: 0,0:09:38.08,0:09:41.04,Default,,0,0,0,,and then you two grab the hat, we win.
+Dialogue: 0,0:09:41.13,0:09:41.96,Default,,0,0,0,,The end.
+Dialogue: 0,0:09:44.09,0:09:46.51,Default,,0,0,0,,Did you not… Stealth moves?
+Dialogue: 0,0:09:46.59,0:09:49.09,Default,,0,0,0,,Yeah, yeah, I got it the first time.
+Dialogue: 0,0:09:49.59,0:09:50.63,Default,,0,0,0,,And the third.
+Dialogue: 0,0:09:50.72,0:09:52.85,Default,,0,0,0,,That's not a plan. Snake's smart.
+Dialogue: 0,0:09:52.93,0:09:54.77,Default,,0,0,0,,We can't just… [mutters]
+Dialogue: 0,0:09:54.85,0:09:56.48,Default,,0,0,0,,[scoffs] I looked way cooler.
+Dialogue: 0,0:09:56.56,0:09:58.02,Default,,0,0,0,,We need an actual plan.
+Dialogue: 0,0:09:58.10,0:09:58.93,Default,,0,0,0,,[door shuts]
+Dialogue: 0,0:09:59.02,0:10:00.77,Default,,0,0,0,,Relax.
+Dialogue: 0,0:10:00.86,0:10:02.74,Default,,0,0,0,,We just gotta wait Snake out.
+Dialogue: 0,0:10:02.82,0:10:05.16,Default,,0,0,0,,He'll never guess\Nwhat my most prized possession is.
+Dialogue: 0,0:10:05.65,0:10:08.61,Default,,0,0,0,,- I'm mysterious like that.\N- It's your grandmother's tooth.
+Dialogue: 0,0:10:09.24,0:10:10.83,Default,,0,0,0,,Witch! How?
+Dialogue: 0,0:10:10.91,0:10:14.79,Default,,0,0,0,,It's hanging on a string around your neck.\NYou also did a one-shark show about it.
+Dialogue: 0,0:10:14.87,0:10:16.37,Default,,0,0,0,,- [clicks fin]\N- [music playing]
+Dialogue: 0,0:10:16.45,0:10:19.16,Default,,0,0,0,,{\i1}Your average shark has 300 teeth{\i0}
+Dialogue: 0,0:10:19.25,0:10:22.55,Default,,0,0,0,,{\i1}But my grandmother was like no other{\i0}
+Dialogue: 0,0:10:22.63,0:10:24.76,Default,,0,0,0,,{\i1}3,000 teeth had she{\i0}
+Dialogue: 0,0:10:24.84,0:10:27.47,Default,,0,0,0,,{\i1}Better to face the dangers of the sea{\i0}
+Dialogue: 0,0:10:27.55,0:10:29.89,Default,,0,0,0,,{\i1}But this cuspid{\i0}
+Dialogue: 0,0:10:29.97,0:10:32.89,Default,,0,0,0,,{\i1}Was her most beloved{\i0}
+Dialogue: 0,0:10:34.18,0:10:35.68,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:10:36.77,0:10:40.15,Default,,0,0,0,,No!
+Dialogue: 0,0:10:40.94,0:10:43.15,Default,,0,0,0,,[Snake cackles, hisses]
+Dialogue: 0,0:10:43.23,0:10:46.28,Default,,0,0,0,,One down, two to go.
+Dialogue: 0,0:10:46.78,0:10:48.37,Default,,0,0,0,,- [yelling]\N- [beep]
+Dialogue: 0,0:10:48.44,0:10:50.53,Default,,0,0,0,,- [grunts]\N- [gasps] Witch!
+Dialogue: 0,0:10:51.03,0:10:53.28,Default,,0,0,0,,- How did you…?\N- We'll never win that way.
+Dialogue: 0,0:10:53.37,0:10:56.50,Default,,0,0,0,,As I was saying, we need a plan.
+Dialogue: 0,0:10:57.70,0:11:00.58,Default,,0,0,0,,Oh. What new streaming service is this?
+Dialogue: 0,0:11:00.67,0:11:01.92,Default,,0,0,0,,Wait, that's my room.
+Dialogue: 0,0:11:02.00,0:11:04.04,Default,,0,0,0,,No fair. I want to be on TV.
+Dialogue: 0,0:11:04.13,0:11:07.63,Default,,0,0,0,,- Do you have a camera in my room?\N- No. I have multiple cameras.
+Dialogue: 0,0:11:09.01,0:11:11.35,Default,,0,0,0,,Uh… Is that not a normal thing to do?
+Dialogue: 0,0:11:13.68,0:11:15.43,Default,,0,0,0,,I'm new to having a team.
+Dialogue: 0,0:11:15.51,0:11:19.06,Default,,0,0,0,,Just figured a good teammate knows\Nwhat her besties are up to at all times.
+Dialogue: 0,0:11:19.14,0:11:21.31,Default,,0,0,0,,Anyhoo, focusing on Snake,
+Dialogue: 0,0:11:21.39,0:11:23.81,Default,,0,0,0,,who's the one we're mad at\Nright now, right?
+Dialogue: 0,0:11:23.90,0:11:25.11,Default,,0,0,0,,I'm not sure anymore.
+Dialogue: 0,0:11:25.69,0:11:27.48,Default,,0,0,0,,He is, and he's up one.
+Dialogue: 0,0:11:27.57,0:11:30.28,Default,,0,0,0,,But we can still win if we play smart.
+Dialogue: 0,0:11:30.36,0:11:32.40,Default,,0,0,0,,Okay, but I have to change first.
+Dialogue: 0,0:11:32.49,0:11:35.28,Default,,0,0,0,,Without the pendant,\Nthis ensemble is wrecked.
+Dialogue: 0,0:11:36.91,0:11:38.91,Default,,0,0,0,,Hmm. Speaking of wrecked.
+Dialogue: 0,0:11:38.99,0:11:42.29,Default,,0,0,0,,Remember when I said\N{\i1}not{\i0} to flush the toilet?
+Dialogue: 0,0:11:43.29,0:11:45.25,Default,,0,0,0,,Thanks, magic trash can.
+Dialogue: 0,0:11:46.34,0:11:47.38,Default,,0,0,0,,Abra-ca-flush.
+Dialogue: 0,0:11:49.88,0:11:52.22,Default,,0,0,0,,- The magic trash can?\N- I couldn't help myself.
+Dialogue: 0,0:11:53.01,0:11:54.97,Default,,0,0,0,,No more flushing the toilet!
+Dialogue: 0,0:11:55.05,0:11:59.60,Default,,0,0,0,,Very, very bad things happen\Nwhen you do that!
+Dialogue: 0,0:11:59.68,0:12:00.68,Default,,0,0,0,,Got it?
+Dialogue: 0,0:12:02.14,0:12:02.97,Default,,0,0,0,,Good.
+Dialogue: 0,0:12:03.98,0:12:05.27,Default,,0,0,0,,I trust you.
+Dialogue: 0,0:12:06.15,0:12:06.98,Default,,0,0,0,,[door slams]
+Dialogue: 0,0:12:09.15,0:12:11.36,Default,,0,0,0,,How am I supposed to find anything\Nin this mess?
+Dialogue: 0,0:12:14.99,0:12:17.12,Default,,0,0,0,,Off to the magic trash can with these.
+Dialogue: 0,0:12:18.87,0:12:20.00,Default,,0,0,0,,- [door shuts]\N- [sighs]
+Dialogue: 0,0:12:22.75,0:12:24.79,Default,,0,0,0,,- Hmm.\N- [dial clicking]
+Dialogue: 0,0:12:27.71,0:12:30.21,Default,,0,0,0,,Okay. Easy. Easy, now.
+Dialogue: 0,0:12:30.30,0:12:33.55,Default,,0,0,0,,I just want to figure out\Nwhat's clogging you
+Dialogue: 0,0:12:33.63,0:12:35.34,Default,,0,0,0,,and get this over with.
+Dialogue: 0,0:12:40.22,0:12:42.64,Default,,0,0,0,,[groans] I live with a bunch of animals.
+Dialogue: 0,0:12:43.56,0:12:44.98,Default,,0,0,0,,I am the only one with fur.
+Dialogue: 0,0:12:46.44,0:12:48.03,Default,,0,0,0,,Am I losing fur in the shower?
+Dialogue: 0,0:12:49.11,0:12:50.99,Default,,0,0,0,,[chuckling] Okay, that's not mine.
+Dialogue: 0,0:12:51.07,0:12:52.45,Default,,0,0,0,,Unless I'm going gray?
+Dialogue: 0,0:12:52.53,0:12:54.70,Default,,0,0,0,,Wait. Is that one of Shark's wigs?
+Dialogue: 0,0:12:54.78,0:12:56.87,Default,,0,0,0,,Who flushes a wig down the toilet?
+Dialogue: 0,0:12:57.45,0:13:00.62,Default,,0,0,0,,Uh, is that a USB cable? Webs!
+Dialogue: 0,0:13:01.33,0:13:04.92,Default,,0,0,0,,[groans] Are you kidding me, Piranha?\NIt's okay to have two.
+Dialogue: 0,0:13:05.41,0:13:07.70,Default,,0,0,0,,Snake? Come on!
+Dialogue: 0,0:13:07.79,0:13:11.84,Default,,0,0,0,,Everyone using the toilet as a trash can?\NNo wonder it's so clogged.
+Dialogue: 0,0:13:11.92,0:13:12.80,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:13:12.88,0:13:14.84,Default,,0,0,0,,[Shark humming tune]
+Dialogue: 0,0:13:15.76,0:13:16.76,Default,,0,0,0,,Shark!
+Dialogue: 0,0:13:17.30,0:13:18.93,Default,,0,0,0,,No more magic trash can!
+Dialogue: 0,0:13:19.01,0:13:20.80,Default,,0,0,0,,Oh, I've been looking for that.
+Dialogue: 0,0:13:20.89,0:13:23.39,Default,,0,0,0,,[in gruff voice] I mean…\NSorry, I-I can't hear you.
+Dialogue: 0,0:13:23.47,0:13:27.10,Default,,0,0,0,,I also don't know who you are\Nbecause I'm in character. Gotta go!
+Dialogue: 0,0:13:28.60,0:13:29.73,Default,,0,0,0,,Piranha!
+Dialogue: 0,0:13:29.81,0:13:33.15,Default,,0,0,0,,What is going on? Why aren't you cleaning?\NHey! Get back here!
+Dialogue: 0,0:13:33.23,0:13:34.40,Default,,0,0,0,,[tank gurgling]
+Dialogue: 0,0:13:36.32,0:13:39.28,Default,,0,0,0,,Just an honest fisherman\Ntrying to catch my family's dinner.
+Dialogue: 0,0:13:39.37,0:13:41.33,Default,,0,0,0,,Hey! I'm nobody's dinner.
+Dialogue: 0,0:13:41.41,0:13:43.79,Default,,0,0,0,,[Shark] But my family\Nhasn't eaten in days.
+Dialogue: 0,0:13:43.87,0:13:45.46,Default,,0,0,0,,Why are you even in disguise?
+Dialogue: 0,0:13:45.54,0:13:47.54,Default,,0,0,0,,Don't question my process!
+Dialogue: 0,0:13:49.29,0:13:51.75,Default,,0,0,0,,[scoffs] I'm the one\Nwho should be insulted.
+Dialogue: 0,0:13:51.84,0:13:54.39,Default,,0,0,0,,Lowering on webs from the ceiling\Nis kind of my thing.
+Dialogue: 0,0:13:55.46,0:13:57.59,Default,,0,0,0,,- He's on the move. Positions!\N- [Piranha gasps]
+Dialogue: 0,0:13:57.68,0:13:58.51,Default,,0,0,0,,[reeling]
+Dialogue: 0,0:14:02.01,0:14:05.43,Default,,0,0,0,,[Webs] {\i1}Wait for it.{\i0}\N{\i1}He always nukes his breakfast push pop.{\i0}
+Dialogue: 0,0:14:05.52,0:14:07.94,Default,,0,0,0,,He calls it\Nhis morning push-me-up. [chuckles]
+Dialogue: 0,0:14:08.02,0:14:10.65,Default,,0,0,0,,{\i1}Pretty dumb.{\i0}\N{\i1}The sound of the microwave will cover you.{\i0}
+Dialogue: 0,0:14:10.73,0:14:11.90,Default,,0,0,0,,[retches]
+Dialogue: 0,0:14:12.73,0:14:14.48,Default,,0,0,0,,- Oh, no.\N- What's wrong?
+Dialogue: 0,0:14:14.57,0:14:15.49,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:16.24,0:14:18.58,Default,,0,0,0,,Uh, nothing's wrong.\NJust focus on the hat, Piranha.
+Dialogue: 0,0:14:18.65,0:14:20.65,Default,,0,0,0,,Just the hat. You have 30 seconds.
+Dialogue: 0,0:14:21.45,0:14:22.45,Default,,0,0,0,,{\i1}Twenty-nine.{\i0}
+Dialogue: 0,0:14:22.53,0:14:24.37,Default,,0,0,0,,{\i1}Twenty-eight. Twenty-seven.{\i0}
+Dialogue: 0,0:14:24.95,0:14:26.33,Default,,0,0,0,,{\i1}- Twenty-six.{\i0}\N- [microwave beeps]
+Dialogue: 0,0:14:27.08,0:14:29.83,Default,,0,0,0,,- Nice of you to drop in.\N- [gasps] My teacup!
+Dialogue: 0,0:14:29.92,0:14:33.01,Default,,0,0,0,,You really stashed your tea set\Nsomeplace safe.
+Dialogue: 0,0:14:33.09,0:14:34.09,Default,,0,0,0,,Good thing…
+Dialogue: 0,0:14:34.17,0:14:35.42,Default,,0,0,0,,[slurps]
+Dialogue: 0,0:14:35.50,0:14:37.21,Default,,0,0,0,,…I'm a safe-cracker.
+Dialogue: 0,0:14:37.30,0:14:39.14,Default,,0,0,0,,You give that back to me right now!
+Dialogue: 0,0:14:39.22,0:14:42.85,Default,,0,0,0,,I'd be happy to.\NJust forget all this chore wheel business.
+Dialogue: 0,0:14:42.93,0:14:45.98,Default,,0,0,0,,Oh, and admit that I'm the better Bad Guy.
+Dialogue: 0,0:14:46.56,0:14:48.06,Default,,0,0,0,,[grunts] Never!
+Dialogue: 0,0:14:48.14,0:14:50.64,Default,,0,0,0,,Too bad.\NGuess I'll just have to prove it to you.
+Dialogue: 0,0:14:50.73,0:14:51.56,Default,,0,0,0,,[Piranha grunts]
+Dialogue: 0,0:14:51.65,0:14:55.49,Default,,0,0,0,,Which won't be hard,\Nsince I only have one last item to steal.
+Dialogue: 0,0:14:55.57,0:14:57.53,Default,,0,0,0,,Whatever junk Webs cares about.
+Dialogue: 0,0:14:57.61,0:14:59.61,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:59.70,0:15:01.54,Default,,0,0,0,,Whoo! I've got a live one.
+Dialogue: 0,0:15:01.61,0:15:04.99,Default,,0,0,0,,Bertha, get the net!\NIn this scene, I have a wife named Bertha.
+Dialogue: 0,0:15:07.33,0:15:08.54,Default,,0,0,0,,{\i1}Whoa!{\i0}
+Dialogue: 0,0:15:08.62,0:15:11.62,Default,,0,0,0,,[scoffs] Amateur.\NI told you I should have done it.
+Dialogue: 0,0:15:12.33,0:15:15.21,Default,,0,0,0,,{\i1}And stop fighting.{\i0}\N{\i1}You're just making things worse.{\i0}
+Dialogue: 0,0:15:15.29,0:15:16.29,Default,,0,0,0,,[Piranha screams]
+Dialogue: 0,0:15:16.38,0:15:19.68,Default,,0,0,0,,[Snake cackles]
+Dialogue: 0,0:15:21.47,0:15:22.51,Default,,0,0,0,,[cackles]
+Dialogue: 0,0:15:23.47,0:15:24.47,Default,,0,0,0,,[retches]
+Dialogue: 0,0:15:28.27,0:15:29.40,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:29.48,0:15:30.69,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:34.31,0:15:36.02,Default,,0,0,0,,Are you going to hurl?
+Dialogue: 0,0:15:36.52,0:15:37.69,Default,,0,0,0,,Nothing to be ashamed of.
+Dialogue: 0,0:15:37.78,0:15:40.78,Default,,0,0,0,,Happened to me when I first learned\Nto spin webs as a spiderling.
+Dialogue: 0,0:15:41.45,0:15:42.74,Default,,0,0,0,,I'm not gonna hurl.
+Dialogue: 0,0:15:42.82,0:15:45.45,Default,,0,0,0,,But my brain did just hurl up an idea.
+Dialogue: 0,0:15:45.53,0:15:46.66,Default,,0,0,0,,[gasps, grunts]
+Dialogue: 0,0:15:48.70,0:15:52.04,Default,,0,0,0,,Digging in the trash?\NAnd you act like you're the clean one.
+Dialogue: 0,0:15:52.12,0:15:55.58,Default,,0,0,0,,I am. But we have to play dirty\Nif we're gonna beat Snake.
+Dialogue: 0,0:15:55.67,0:15:58.05,Default,,0,0,0,,[chuckles] I've never played dirt before.
+Dialogue: 0,0:15:58.13,0:16:01.59,Default,,0,0,0,,Played a sand dune once at a beach heist.\NBecame best friends with a seagull.
+Dialogue: 0,0:16:01.67,0:16:03.38,Default,,0,0,0,,No, not like actual…
+Dialogue: 0,0:16:03.47,0:16:04.51,Default,,0,0,0,,[sighs] Never mind.
+Dialogue: 0,0:16:06.30,0:16:09.43,Default,,0,0,0,,Shark, I have\Nthe role of a lifetime for you.
+Dialogue: 0,0:16:09.52,0:16:12.19,Default,,0,0,0,,Webs, since your thing is\Nthe only thing he hasn't gotten,
+Dialogue: 0,0:16:12.27,0:16:13.90,Default,,0,0,0,,I'm sorry, you have to be the bait.
+Dialogue: 0,0:16:13.98,0:16:16.61,Default,,0,0,0,,Are you kidding?!\NI've always wanted to be bait.
+Dialogue: 0,0:16:16.69,0:16:19.40,Default,,0,0,0,,It's number 12 on\Nmy list of things to do once I had a team.
+Dialogue: 0,0:16:19.48,0:16:22.53,Default,,0,0,0,,Keep him distracted,\Nbut get him to the bathroom in 20 minutes.
+Dialogue: 0,0:16:22.61,0:16:26.32,Default,,0,0,0,,Shark, your job is to let him in,\Nbut only once I give you the signal.
+Dialogue: 0,0:16:26.91,0:16:27.95,Default,,0,0,0,,What's the signal?
+Dialogue: 0,0:16:28.03,0:16:30.28,Default,,0,0,0,,Oh, you'll know when it happens.
+Dialogue: 0,0:16:30.37,0:16:31.71,Default,,0,0,0,,I'm all for theatrics,
+Dialogue: 0,0:16:31.79,0:16:34.67,Default,,0,0,0,,but not telling us\Nfeels unnecessarily dramatic.
+Dialogue: 0,0:16:35.17,0:16:36.84,Default,,0,0,0,,Is that even possible?
+Dialogue: 0,0:16:36.92,0:16:38.71,Default,,0,0,0,,Can your tech do non-spying stuff?
+Dialogue: 0,0:16:41.26,0:16:44.81,Default,,0,0,0,,We should be out pulling heists,\Nbut instead, I'm cleaning up their messes.
+Dialogue: 0,0:16:45.43,0:16:48.77,Default,,0,0,0,,What are they doing flushing all this junk\Ndown the toilet? [sighs]
+Dialogue: 0,0:16:49.51,0:16:51.01,Default,,0,0,0,,[grunts] Hmm.
+Dialogue: 0,0:16:51.81,0:16:53.23,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:53.77,0:16:55.40,Default,,0,0,0,,Who flushes a diamond down the…
+Dialogue: 0,0:16:55.48,0:16:58.15,Default,,0,0,0,,Oh… right.
+Dialogue: 0,0:16:58.23,0:16:59.27,Default,,0,0,0,,[sirens wailing]
+Dialogue: 0,0:16:59.36,0:17:01.07,Default,,0,0,0,,Got to get rid of the evidence.
+Dialogue: 0,0:17:01.78,0:17:02.95,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:17:04.49,0:17:05.41,Default,,0,0,0,,[flushing]
+Dialogue: 0,0:17:06.78,0:17:11.70,Default,,0,0,0,,Maybe the tank being clogged\Nis a little my fault too.
+Dialogue: 0,0:17:12.29,0:17:15.50,Default,,0,0,0,,- I can't believe what you're saying.\N- [Webs] Keep your voice down.
+Dialogue: 0,0:17:15.58,0:17:19.17,Default,,0,0,0,,We don't want you-know-who to hear\Nwhere I keep my you-know-what.
+Dialogue: 0,0:17:19.25,0:17:21.71,Default,,0,0,0,,How can you tell me to be quiet\Nat a time like this?
+Dialogue: 0,0:17:22.30,0:17:23.68,Default,,0,0,0,,Be cool.
+Dialogue: 0,0:17:23.76,0:17:27.89,Default,,0,0,0,,And as long as my favorite thing\Nalso stays cool, Snake will never find it.
+Dialogue: 0,0:17:29.01,0:17:30.80,Default,,0,0,0,,[cackles, hisses]
+Dialogue: 0,0:17:31.39,0:17:33.18,Default,,0,0,0,,[humming] Ah.
+Dialogue: 0,0:17:33.27,0:17:35.94,Default,,0,0,0,,Not so smart after all, are you, Webs?
+Dialogue: 0,0:17:36.02,0:17:38.65,Default,,0,0,0,,It's got to stay cool, eh? [chuckles]
+Dialogue: 0,0:17:38.73,0:17:40.69,Default,,0,0,0,,[mutters]
+Dialogue: 0,0:17:40.77,0:17:43.56,Default,,0,0,0,,How can any of this junk\Nbe your favorite thing?
+Dialogue: 0,0:17:43.65,0:17:45.53,Default,,0,0,0,,- [squeaking]\N- Oh, hello, gorgeous.
+Dialogue: 0,0:17:49.07,0:17:50.57,Default,,0,0,0,,[muttering] What's this?
+Dialogue: 0,0:17:50.66,0:17:51.95,Default,,0,0,0,,"Hi, Snake."
+Dialogue: 0,0:17:52.03,0:17:53.20,Default,,0,0,0,,"Hi, Snake"?
+Dialogue: 0,0:17:54.08,0:17:56.04,Default,,0,0,0,,[gasps, hisses]
+Dialogue: 0,0:17:56.12,0:17:59.42,Default,,0,0,0,,That eight-legged rat tricked me\Ninto doing her chore.
+Dialogue: 0,0:18:01.88,0:18:03.13,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:03.21,0:18:04.04,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:04.13,0:18:06.05,Default,,0,0,0,,- [cackles]\N- [beeping]
+Dialogue: 0,0:18:06.13,0:18:09.22,Default,,0,0,0,,Just a regular old plumber,\Nplumbing stuff.
+Dialogue: 0,0:18:09.30,0:18:11.80,Default,,0,0,0,,Definitely not waiting on\Nsome kind of signal.
+Dialogue: 0,0:18:13.18,0:18:14.52,Default,,0,0,0,,[flushing]
+Dialogue: 0,0:18:14.60,0:18:16.89,Default,,0,0,0,,- [tank gurgling]\N- [sighs] I deserve this one.
+Dialogue: 0,0:18:26.03,0:18:27.49,Default,,0,0,0,,[gasps] Hmm.
+Dialogue: 0,0:18:27.99,0:18:30.37,Default,,0,0,0,,This is obviously\Nanother one of Webs' tricks,
+Dialogue: 0,0:18:30.45,0:18:32.58,Default,,0,0,0,,so I shouldn't follow them. [chuckles]
+Dialogue: 0,0:18:32.66,0:18:35.20,Default,,0,0,0,,Unless that's exactly\Nwhat she'd want me to do.
+Dialogue: 0,0:18:37.96,0:18:41.51,Default,,0,0,0,,Oh, did Wolf say something about\Nthe toilet and {\i1}not{\i0} flushing it?
+Dialogue: 0,0:18:41.58,0:18:44.08,Default,,0,0,0,,Is that why the lights went out?\NOr was that the signal?
+Dialogue: 0,0:18:44.17,0:18:46.51,Default,,0,0,0,,- [banging on door]\N- [gasps] No one's here!
+Dialogue: 0,0:18:46.59,0:18:48.59,Default,,0,0,0,,I mean, no one important.
+Dialogue: 0,0:18:48.67,0:18:51.13,Default,,0,0,0,,Just Ron, a humble plumber.
+Dialogue: 0,0:18:51.22,0:18:54.72,Default,,0,0,0,,Humble plumber. Humble plumber.\NThose vocal exercises are paying off.
+Dialogue: 0,0:18:54.81,0:18:57.98,Default,,0,0,0,,- [Snake] Come on, Shark. Open up.\N- I said my name is Ron.
+Dialogue: 0,0:18:59.98,0:19:01.19,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:08.28,0:19:09.87,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:09.95,0:19:10.78,Default,,0,0,0,,[gurgling]
+Dialogue: 0,0:19:11.49,0:19:14.41,Default,,0,0,0,,Come on. Come on. It's got to be here.
+Dialogue: 0,0:19:14.49,0:19:17.29,Default,,0,0,0,,Oh, what's that,\Nsir I've never met before?
+Dialogue: 0,0:19:17.37,0:19:19.12,Default,,0,0,0,,You know exactly what I'm looking for.
+Dialogue: 0,0:19:19.20,0:19:22.79,Default,,0,0,0,,And if you're not going to help me\Nfind Webs' thing, then leave.
+Dialogue: 0,0:19:22.88,0:19:26.01,Default,,0,0,0,,A plumber never quits\Nuntil the job is done.
+Dialogue: 0,0:19:26.63,0:19:28.05,Default,,0,0,0,,[water sloshing]
+Dialogue: 0,0:19:30.17,0:19:32.96,Default,,0,0,0,,- Hmm. Hey.\N- [flushing]
+Dialogue: 0,0:19:33.55,0:19:35.14,Default,,0,0,0,,- Done.\N- [tank gurgling]
+Dialogue: 0,0:19:35.22,0:19:37.35,Default,,0,0,0,,Oh, no, no, no. No, no, no.\NWho keeps flushing?
+Dialogue: 0,0:19:39.81,0:19:41.65,Default,,0,0,0,,[Shark gasps]
+Dialogue: 0,0:19:43.15,0:19:46.07,Default,,0,0,0,,What do you know? Spill it.\NYou're not that good an actor.
+Dialogue: 0,0:19:47.02,0:19:49.52,Default,,0,0,0,,Those are pretty big words\Nfor somebody without a hat.
+Dialogue: 0,0:19:49.61,0:19:50.49,Default,,0,0,0,,What? How?
+Dialogue: 0,0:19:51.57,0:19:52.99,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:19:55.12,0:19:56.04,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:56.78,0:19:57.78,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:19:58.79,0:19:59.79,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:20:02.21,0:20:03.50,Default,,0,0,0,,[yells]
+Dialogue: 0,0:20:03.58,0:20:04.54,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:20:04.63,0:20:07.34,Default,,0,0,0,,Nice try. Ready to give up?
+Dialogue: 0,0:20:08.46,0:20:12.71,Default,,0,0,0,,[sighs] I hate to say it,\Nbut you really are the better Bad Guy…
+Dialogue: 0,0:20:14.51,0:20:16.18,Default,,0,0,0,,at losing hats!
+Dialogue: 0,0:20:17.22,0:20:18.22,Default,,0,0,0,,What the…?
+Dialogue: 0,0:20:19.18,0:20:20.47,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:20:20.56,0:20:22.48,Default,,0,0,0,,Now, that's what I call a plan.
+Dialogue: 0,0:20:24.27,0:20:27.40,Default,,0,0,0,,We actually beat Snake.\NNot that I ever thought we wouldn't.
+Dialogue: 0,0:20:27.48,0:20:30.11,Default,,0,0,0,,I didn't think we would.\NThat guy steals in his sleep.
+Dialogue: 0,0:20:30.19,0:20:32.28,Default,,0,0,0,,The doctors call it Sleptomania.
+Dialogue: 0,0:20:32.36,0:20:35.11,Default,,0,0,0,,He's always setting off\Nmy motion-sensor cameras at night.
+Dialogue: 0,0:20:35.20,0:20:38.91,Default,,0,0,0,,We need to have a talk about privacy,\Nand respecting it.
+Dialogue: 0,0:20:38.99,0:20:41.45,Default,,0,0,0,,That hat looks terrible on you.
+Dialogue: 0,0:20:41.54,0:20:44.21,Default,,0,0,0,,You don't have\Nthe inherent cool factor to pull it off.
+Dialogue: 0,0:20:44.29,0:20:47.13,Default,,0,0,0,,I feel plenty cool,\Nbut also a little itchy.
+Dialogue: 0,0:20:48.04,0:20:49.46,Default,,0,0,0,,Don't you ever wash this thing?
+Dialogue: 0,0:20:49.54,0:20:52.84,Default,,0,0,0,,I think we both know that hygiene\Nis a pretty low priority for me.
+Dialogue: 0,0:20:54.55,0:20:57.26,Default,,0,0,0,,[cackles, hisses]
+Dialogue: 0,0:20:58.14,0:21:00.35,Default,,0,0,0,,I lost fair and square.\NI'll do the chores.
+Dialogue: 0,0:21:00.43,0:21:04.60,Default,,0,0,0,,But I just gotta know.\NWebs, what is your favorite thing?
+Dialogue: 0,0:21:05.23,0:21:07.07,Default,,0,0,0,,Hanging out with my new friends.
+Dialogue: 0,0:21:08.73,0:21:10.07,Default,,0,0,0,,Uh, you guys.
+Dialogue: 0,0:21:10.61,0:21:11.99,Default,,0,0,0,,By even trying to steal it,
+Dialogue: 0,0:21:12.07,0:21:14.45,Default,,0,0,0,,you gave me more,\Nbecause we spent the day together.
+Dialogue: 0,0:21:14.53,0:21:15.53,Default,,0,0,0,,Aww!
+Dialogue: 0,0:21:15.61,0:21:18.53,Default,,0,0,0,,Well, then I'll steal it\Nby not hanging out with you anymore.
+Dialogue: 0,0:21:18.62,0:21:20.66,Default,,0,0,0,,Or, if you wanted some help,
+Dialogue: 0,0:21:20.74,0:21:23.12,Default,,0,0,0,,I'd be down to tag along\Nand do the chores with you.
+Dialogue: 0,0:21:23.20,0:21:25.41,Default,,0,0,0,,I actually love cleaning.
+Dialogue: 0,0:21:25.50,0:21:28.96,Default,,0,0,0,,And cleaning with friends\Nis two great things combined.
+Dialogue: 0,0:21:29.04,0:21:32.42,Default,,0,0,0,,I already organized the disguise closet\Nand cleaned the bathroom.
+Dialogue: 0,0:21:32.50,0:21:35.55,Default,,0,0,0,,And Webs tricked me\Ninto cleaning out the fridge.
+Dialogue: 0,0:21:35.63,0:21:36.88,Default,,0,0,0,,Respect, by the way.
+Dialogue: 0,0:21:36.97,0:21:38.97,Default,,0,0,0,,I guess that just leaves\Norganizing the loot.
+Dialogue: 0,0:21:46.52,0:21:48.11,Default,,0,0,0,,That's more your style.
+Dialogue: 0,0:21:48.19,0:21:50.36,Default,,0,0,0,,I have to admit… [hisses]
+Dialogue: 0,0:21:50.44,0:21:52.53,Default,,0,0,0,,…the lair does smell better.
+Dialogue: 0,0:21:53.40,0:21:56.95,Default,,0,0,0,,What? Snakes have\Na highly attuned sense of smell.
+Dialogue: 0,0:21:57.03,0:22:00.49,Default,,0,0,0,,This dump has gone from "sad gym"\Nto "rom-com B&B."
+Dialogue: 0,0:22:01.53,0:22:02.82,Default,,0,0,0,,[Snake hisses]
+Dialogue: 0,0:22:03.91,0:22:07.04,Default,,0,0,0,,Hey, hey, hey! Wolf, come on, man.\NYou're making a mess.
+Dialogue: 0,0:22:07.12,0:22:08.50,Default,,0,0,0,,Yeah, you gotta clean that up.
+Dialogue: 0,0:22:08.58,0:22:12.29,Default,,0,0,0,,{\i1}I'm{\i0} making a mess?\NYeah, okay, I flushed a few things.
+Dialogue: 0,0:22:12.38,0:22:13.63,Default,,0,0,0,,But you?
+Dialogue: 0,0:22:13.71,0:22:17.05,Default,,0,0,0,,You're the ones who flushed\Nevery last thing down the toilet!
+Dialogue: 0,0:22:17.13,0:22:19.17,Default,,0,0,0,,You know how long it took me to unclog…
+Dialogue: 0,0:22:19.26,0:22:20.09,Default,,0,0,0,,Wait.
+Dialogue: 0,0:22:20.68,0:22:24.23,Default,,0,0,0,,How did it get so clean in here?\NWhere did all the mess go?
+Dialogue: 0,0:22:24.81,0:22:26.48,Default,,0,0,0,,You didn't flush it down the toilet?
+Dialogue: 0,0:22:27.35,0:22:28.77,Default,,0,0,0,,- No.\N- No way.
+Dialogue: 0,0:22:28.85,0:22:29.68,Default,,0,0,0,,Yes, we did.
+Dialogue: 0,0:22:29.77,0:22:31.94,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:22:33.23,0:22:34.82,Default,,0,0,0,,- [chuckles]\N- Don't you do it!
+Dialogue: 0,0:22:35.73,0:22:37.52,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:22:38.32,0:22:39.86,Default,,0,0,0,,[Snake] Oh, it's all over my hat!
